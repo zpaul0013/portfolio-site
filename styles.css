@@ -1,8 +1,9 @@
-head{
-  h1 {text-align: center;
+head {
+  text-align: center;
   font-size: 50px;
      }
-  color: white;
+  h1 {
+    color: white;
   text-align: center;
   font-size: 60px;
 }
@@ -20,6 +21,8 @@ h3 {
 p {
   font-family: verdana;
   font-size: 20px;
+  color: purple;
+  border-style: dotted;
 }
 img{
   border-radius: 8px;
