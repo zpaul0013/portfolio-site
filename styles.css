@@ -4,7 +4,7 @@ h1 {
   font-size: 60px;
 }
 body{
-  background-color: lightpurple;
+  background-color: lightblue;
 } 
 title {
   Color: Green;
@@ -16,5 +16,5 @@ p {
 }
 img{
   border-radius: 8px;
-  width: 120px;
+  width: 250px;
 }
