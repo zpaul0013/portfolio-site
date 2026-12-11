@@ -1,4 +1,4 @@
-title {
+h1 {
   color: white;
   text-align: center;
   font-size: 60px;
@@ -6,7 +6,11 @@ title {
 body{
   background-color: lightblue;
 } 
-h1 {
+h2 {
+  Color: Green;
+  font-size:25px;
+}
+h3 {
   Color: Green;
   font-size:25px;
 }
