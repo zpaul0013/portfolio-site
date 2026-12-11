@@ -5,8 +5,9 @@ head {
      }
   h1 {
     color: white;
-  text-align: center;
-  font-size: 50px;
+    text-align: center;
+    font-size: 50px;
+    font-family: "Lucida Console", "Courier New", monospace;
 }
 body{
   background-color: lightblue;
