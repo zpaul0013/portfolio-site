@@ -24,6 +24,7 @@ p {
   font-size: 20px;
   color: purple;
   border-style: dotted;
+  text-align: center;
 }
 img{
   border-radius: 8px;
